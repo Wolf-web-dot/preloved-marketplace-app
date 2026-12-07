@@ -1,0 +1,9 @@
+.env
+.env.*
+!.env.example
+google-services.json
+firebase_options.dart
+GoogleService-Info.plist
+
+node_modules/
+dist/
